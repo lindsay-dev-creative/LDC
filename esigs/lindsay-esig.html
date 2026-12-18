@@ -6,15 +6,22 @@
 <meta name="supported-color-schemes" content="light dark">
 <title>Lindsay Young, Email Signature</title>
 <style>
-  /* Instrument Serif (name) from Google Fonts. Lora Regular (title),
-     self-hosted from this repo. Apple Mail and iPhone load them;
-     Gmail and Outlook fall back to Georgia. */
+  /* Instrument Serif (name) and Inter (title) from Google Fonts.
+     Apple Mail and iPhone load them; Gmail and Outlook fall back
+     to Georgia (name) and Helvetica/Arial (title). */
   @font-face {
     font-family:'Instrument Serif';
     font-style:normal;
     font-weight:400;
     font-display:swap;
     src:url('https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjnTLgNs.woff2') format('woff2');
+  }
+  @font-face {
+    font-family:'Inter';
+    font-style:normal;
+    font-weight:400;
+    font-display:swap;
+    src:url('https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiJ-Ek-_EeA.woff2') format('woff2');
   }
   @font-face {
     font-family:'Lora';
@@ -90,10 +97,10 @@
 
             <!-- Name block -->
             <div style="padding-bottom:10px;">
-              <div class="sig-name" style="font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-size:26px;font-weight:400;color:#0a0a0a;letter-spacing:0em;line-height:1.15em;">
+              <div class="sig-name" style="font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-size:25px;font-weight:400;color:#0a0a0a;letter-spacing:0em;line-height:1.15em;">
                 Lindsay Young
               </div>
-              <div style="font-family:'Lora',Georgia,'Times New Roman',serif;font-size:14px;font-weight:400;color:#d4a85a;letter-spacing:0em;margin-top:3px;line-height:1.5;">
+              <div style="font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;color:#d4a85a;letter-spacing:0em;margin-top:3px;line-height:1.5;">
                 Owner & Creative Director
               </div>
             </div>
