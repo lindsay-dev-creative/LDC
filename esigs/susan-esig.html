@@ -6,8 +6,16 @@
 <meta name="supported-color-schemes" content="light dark">
 <title>Susan Jones Esig</title>
 <style>
-  /* Lora SemiBold (name) and Regular (title), self-hosted from this repo.
-     Apple Mail and iPhone load them; Gmail and Outlook fall back to Georgia. */
+  /* Instrument Serif (name) from Google Fonts. Apple Mail and iPhone
+     load it; Gmail and Outlook fall back to Georgia. Title and contact
+     lines use the system sans. */
+  @font-face {
+    font-family:'Instrument Serif';
+    font-style:normal;
+    font-weight:400;
+    font-display:swap;
+    src:url('https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjnTLgNs.woff2') format('woff2');
+  }
   @font-face {
     font-family:'Lora';
     font-style:normal;
@@ -82,10 +90,10 @@
 
             <!-- Name block -->
             <div style="padding-bottom:10px;">
-              <div class="sig-name" style="font-family:'Lora',Georgia,'Times New Roman',serif;font-size:20px;font-weight:600;color:#0a0a0a;letter-spacing:-0.01em;line-height:1.25em;">
+              <div class="sig-name" style="font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-size:25px;font-weight:400;color:#0a0a0a;letter-spacing:0em;line-height:1.15em;">
                 Susan Jones
               </div>
-              <div style="font-family:'Lora',Georgia,'Times New Roman',serif;font-size:14px;font-weight:400;color:#d4a85a;letter-spacing:0em;margin-top:3px;line-height:1.5;">
+              <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;color:#d4a85a;letter-spacing:0em;margin-top:3px;line-height:1.5;">
                 Chief Operating Officer
               </div>
             </div>
@@ -95,11 +103,11 @@
               <tr>
                 <td style="padding:0 8px 0 2px;vertical-align:middle;line-height:1;">
                   <img src="https://raw.githubusercontent.com/lindsay-dev-creative/ldc/main/icons/icon-globe.png"
-                       alt="" width="14" height="14"
-                       class="sig-light" style="display:block;width:14px;height:14px;border:0;">
+                       alt="" width="13" height="13"
+                       class="sig-light" style="display:block;width:13px;height:13px;border:0;">
                   <img src="https://raw.githubusercontent.com/lindsay-dev-creative/ldc/main/icons/icon-globe-white.png"
-                       alt="" width="14" height="14"
-                       class="sig-dark" style="display:none;mso-hide:all;max-height:0;overflow:hidden;width:14px;height:14px;border:0;">
+                       alt="" width="13" height="13"
+                       class="sig-dark" style="display:none;mso-hide:all;max-height:0;overflow:hidden;width:13px;height:13px;border:0;">
                 </td>
                 <td style="vertical-align:middle;">
                   <a href="https://www.lindsaydevcreative.com/"
@@ -109,11 +117,11 @@
               <tr>
                 <td style="padding:0 8px 0 2px;vertical-align:middle;line-height:1;">
                   <img src="https://raw.githubusercontent.com/lindsay-dev-creative/ldc/main/icons/icon-email.png"
-                       alt="" width="14" height="14"
-                       class="sig-light" style="display:block;width:14px;height:14px;border:0;">
+                       alt="" width="13" height="13"
+                       class="sig-light" style="display:block;width:13px;height:13px;border:0;">
                   <img src="https://raw.githubusercontent.com/lindsay-dev-creative/ldc/main/icons/icon-email-white.png"
-                       alt="" width="14" height="14"
-                       class="sig-dark" style="display:none;mso-hide:all;max-height:0;overflow:hidden;width:14px;height:14px;border:0;">
+                       alt="" width="13" height="13"
+                       class="sig-dark" style="display:none;mso-hide:all;max-height:0;overflow:hidden;width:13px;height:13px;border:0;">
                 </td>
                 <td style="vertical-align:middle;">
                   <a class="sig-link" href="mailto:accounting@lindsaydev.com"
